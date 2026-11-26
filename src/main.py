@@ -66,7 +66,7 @@ def main(
         client.book_class(target_day, _class["id"], family_id)
     except BookingFailed as e:
         logger.error(str(e))
-        return
+        raise
     logger.info("Class booked successfully")
 
 
